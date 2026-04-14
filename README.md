@@ -42,6 +42,9 @@ This project demonstrates a hands-on network security lab built in an isolated v
 - Firewalls play a key role in filtering and controlling traffic
 - Stealth scans are harder to detect compared to full connection scans
 
+## full report 
+[view full network security assessment report] 
+
 
 
 ##  Conclusion
