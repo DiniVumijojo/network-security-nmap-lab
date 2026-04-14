@@ -43,7 +43,7 @@ This project demonstrates a hands-on network security lab built in an isolated v
 - Stealth scans are harder to detect compared to full connection scans
 
 ## full report 
-[view full network security assessment report] 
+network-security-nmap-lab report document.pdf
 
 
 
